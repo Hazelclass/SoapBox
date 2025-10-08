@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hazel Soapbox Car | Dibden Park School</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0b1b0f url('https://www.transparenttextures.com/patterns/blueprint.png');
+    color: #f0f0f0;
+    overflow-x: hidden;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background: rgba(0, 40, 20, 0.85);
+    position: sticky;
+    top: 0;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+    color: #7fff9f;
+    letter-spacing: 2px;
+  }
+
+  header img {
+    height: 50px;
+  }
+
+  section {
+    padding: 3rem 2rem;
+    max-width: 900px;
+    margin: auto;
+  }
+
+  h2 {
+    color: #80ff80;
+    border-bottom: 2px solid #56e673;
+    padding-bottom: 0.5rem;
+    text-transform: uppercase;
+  }
+
+  .poem, .letter {
+    background: rgba(255,255,255,0.05);
+    padding: 1.5rem 2rem;
+    border-radius: 10px;
+    line-height: 1.8;
+    font-size: 1.1rem;
+  }
+
+  .team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.2rem;
+    margin-top: 1rem;
+  }
+
+  .member {
+    background: rgba(255,255,255,0.07);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .member h3 {
+    margin: 0.5rem 0;
+    color: #b6ffb6;
+  }
+
+  .member p {
+    font-size: 0.9rem;
+    color: #d6d6d6;
+  }
+
+  .render {
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+  }
+
+  .render img {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 2px solid #56e673;
+    box-shadow: 0 0 25px rgba(80, 255, 140, 0.4);
+  }
+
+  .render p {
+    color: #c0ffc8;
+    margin-top: 0.8rem;
+    font-style: italic;
+  }
+
+  footer {
+    background: rgba(0, 30, 10, 0.9);
+    text-align: center;
+    padding: 1rem;
+    color: #a8ffbf;
+    margin-top: 2rem;
+  }
+
+  a {
+    color: #7fff9f;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Hazel Soapbox Car</h1>
+  <!-- Placeholder logo -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Leaf_icon.svg" alt="Hazel Leaf Logo">
+</header>
+
+<section id="intro">
+  <h2>Dibden Park School – Hazel Class</h2>
+  <p>The Hazel Class of Dibden Park School is building a one-of-a-kind eco soapbox car — powered by teamwork, creativity, and a little bit of chaos! Scroll down to meet the team, read our poem, and see our car render.</p>
+</section>
+
+<!-- 🖼️ Render Section -->
+<section id="render">
+  <h2>Car Render Preview</h2>
+  <div class="render">
+    <!-- Replace the URL below with your own image file -->
+    <img src="https://via.placeholder.com/900x500?text=Hazel+Soapbox+Car+Render" alt="Hazel Soapbox Car Render">
+    <p>Render of the Hazel Soapbox Car concept — designed and built by Hazel Class 🌿</p>
+  </div>
+</section>
+
+<section id="poem">
+  <h2>The Hazel Soapbox Dream</h2>
+  <div class="poem">
+    <p>At Dibden Park, the sparks all fly,<br>
+    Hazel Class is reaching high.<br>
+    With bolts and paint and glowing wire,<br>
+    Their Hazel Car is pure desire.</p>
+
+    <p>Lola sketches curves with flair,<br>
+    Claire’s got blueprints everywhere.<br>
+    Isaac’s wiring up the glow,<br>
+    The LEDs all set to show.</p>
+
+    <p>Jacob’s tightening every seam,<br>
+    Hannah’s painting Hazel green.<br>
+    Vauxhall’s polishing with pride,<br>
+    And Travis takes the driver’s side.</p>
+
+    <p>Paul shouts, “We’re nearly there!”<br>
+    as teamwork fills the evening air.<br>
+    But someone’s missing from the hall...<br>
+    <strong>Bradley’s home — playing COD, that’s all!</strong> 🎮</p>
+
+    <p>They laugh, they build, they cheer, they play,<br>
+    Knowing he’ll show up—one day!<br>
+    For every nut and glowing bar,<br>
+    Still shines the dream — the Hazel Car.</p>
+  </div>
+</section>
+
+<section id="team">
+  <h2>Meet the Team</h2>
+  <div class="team">
+    <div class="member"><h3>Lola</h3><p>Designs the body and outlines every curve.</p></div>
+    <div class="member"><h3>Claire</h3><p>Plans and measures — the brain of the blueprint.</p></div>
+    <div class="member"><h3>Isaac</h3><p>Wiring wizard — makes it all glow!</p></div>
+    <div class="member"><h3>Jacob</h3><p>Builds and bolts the frame to perfection.</p></div>
+    <div class="member"><h3>Bradley</h3><p>Support staff from home... playing Call of Duty 🎮</p></div>
+    <div class="member"><h3>Hannah</h3><p>Paints the Hazel green finish.</p></div>
+    <div class="member"><h3>Vauxhall</h3><p>Polishes every piece until it shines.</p></div>
+    <div class="member"><h3>Travis</h3><p>Test driver and thrill seeker!</p></div>
+    <div class="member"><h3>Paul</h3><p>The motivator — keeps the team rolling.</p></div>
+  </div>
+</section>
+
+<section id="letter">
+  <h2>Letter to Jess</h2>
+  <div class="letter">
+    <p><strong>Dear Jess,</strong></p>
+    <p>We’ve been working hard (well, most of us!) on our proudest project yet — the <strong>Hazel Soapbox Car</strong>. It’s a student-designed, eco-friendly racer built with creativity, teamwork, and heart here at <strong>Dibden Park School</strong>.</p>
+
+    <p>Lola draws, Claire plans, Isaac wires, Jacob builds, Hannah paints, Vauxhall polishes, Travis drives like a pro, and Paul keeps us all motivated. And yes — Bradley’s still “testing” reflexes on Call of Duty 🎮.</p>
+
+    <p>We’re asking for your help to fund our dream. Your support will go towards:
+      <ul>
+        <li>Materials for the frame and body panels</li>
+        <li>Eco-friendly lighting and power components</li>
+        <li>Paint, decals, and safety gear</li>
+      </ul>
+    </p>
+
+    <p>Every pound helps us bring the Hazel Car to life — not just as a vehicle, but as a symbol of what teamwork and creativity can achieve at Dibden Park School. We’d love your support to make this dream roll!</p>
+
+    <p>With appreciation,<br>
+    <strong>The Hazel Class Crew 🌿</strong><br>
+    Dibden Park School</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Hazel Class | Dibden Park School | Designed with 💚 and teamwork</p>
+</footer>
+
+</body>
+</html>
